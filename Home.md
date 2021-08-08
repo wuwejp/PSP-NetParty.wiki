@@ -1,4 +1,4 @@
-** PSP NetPartyについて
+# PSP NetPartyについて
 
 <!---
 /blue.png,,50%
