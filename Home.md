@@ -16,6 +16,13 @@ PSP NetParty (ネトパ・PNP) は、XLink KaiやMHP Tunnelのように<br/>
   自己の責任の上で使用して下さい。
 - 配布、転載などは自由に行なってかまいません。
 
+## ダウンロード
+最新リリースバージョンは **0.8** です (2011/10/6)
+
+\[ [バージョン更新履歴](https://github.com/montehunter/PSP-NetParty/releases) \]
+
+\[ [実装予定・要望リストのまとめ](https://github.com/montehunter/PSP-NetParty/wiki/%E8%A6%81%E6%9C%9B%E3%81%BE%E3%81%A8%E3%82%81) \]
+
 ![PSP NetParty概要図](https://github.com/montehunter/PSP-NetParty-web/raw/main/images/overview.gif)
 
 ## 動作環境・必要なもの
