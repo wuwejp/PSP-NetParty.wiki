@@ -45,7 +45,7 @@ PSP NetParty (ネトパ・PNP) は、XLink KaiやMHP Tunnelのように<br/>
   アダプタのドライバ対応状況やアプリ実行にroot権限が必要なことから、\
   Windows版に比べて難易度は高いです。
 
-## アプリケーションのフォルダ構成
+## アプリケーションのファイル・フォルダ構成
 ```
  PSPNetParty
   ├ icon
