@@ -20,7 +20,8 @@ PSP NetParty (ネトパ・PNP) は、XLink KaiやMHP Tunnelのように<br/>
 
 ## 動作環境・必要なもの
 プレイクライアント(PlayClient)の動作には以下のものが必要です
-- [Java Runtime Environment](https://www.java.com/ja/)
+- [Java Runtime Environment](https://www.java.com/ja/)\
+  こちらで動作確認しているバージョンは1.6.0です。
 - XLink Kai対応の無線LANアダプタ\
   各メーカーよりUSBのアダプタが1000~2000円ほどで販売されています。\
   アダプタ選びについては、以下のユーザーご協力による利用統計を参考にしてみてもいいかと思います。\
@@ -28,8 +29,8 @@ PSP NetParty (ネトパ・PNP) は、XLink KaiやMHP Tunnelのように<br/>
 
 \[Windows\]
 - WinPcap - http://www.winpcap.org/ \
-最新バージョンをインストールすれば大丈夫です。\
-こちらで動作確認しているバージョンは4.1.2です。
+  最新バージョンをインストールすれば大丈夫です。\
+  こちらで動作確認しているバージョンは4.1.2です。
 
 \[Mac OSX / Linux / Unix系\]
 - libpcap (バージョンは0.9)
