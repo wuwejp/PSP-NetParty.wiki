@@ -12,8 +12,8 @@ PSP NetParty (ネトパ・PNP) は、XLink KaiやMHP Tunnelのように<br/>
 
 - このソフトウェアはフリーソフト(GPL)です。
 - 開発者・テスターによる十分なテストをした上での配布となっておりますが、<br/>
-このソフトウェアを利用した事によるいかなる損害も作者は一切の責任を負いません。<br/>
-自己の責任の上で使用して下さい。
+  このソフトウェアを利用した事によるいかなる損害も作者は一切の責任を負いません。<br/>
+  自己の責任の上で使用して下さい。
 - 配布、転載などは自由に行なってかまいません。
 
 ![PSP NetParty概要図](https://github.com/montehunter/PSP-NetParty-web/raw/main/images/overview.gif)
@@ -22,9 +22,9 @@ PSP NetParty (ネトパ・PNP) は、XLink KaiやMHP Tunnelのように<br/>
 プレイクライアント(PlayClient)の動作には以下のものが必要です
 - [Java Runtime Environment](https://www.java.com/ja/)
 - XLink Kai対応の無線LANアダプタ\
-> 各メーカーよりUSBのアダプタが1000~2000円ほどで販売されています。\
-> アダプタ選びについては、以下のユーザーご協力による利用統計を参考にしてみてもいいかと思います。\
-> http://vote1.fc2.com/result/10593727/1/
+  各メーカーよりUSBのアダプタが1000~2000円ほどで販売されています。\
+  アダプタ選びについては、以下のユーザーご協力による利用統計を参考にしてみてもいいかと思います。\
+  http://vote1.fc2.com/result/10593727/1/
 
 \[Windows\]
 - WinPcap - http://www.winpcap.org/ \
@@ -33,9 +33,9 @@ PSP NetParty (ネトパ・PNP) は、XLink KaiやMHP Tunnelのように<br/>
 
 \[Mac OSX / Linux / Unix系\]
 - libpcap (バージョンは0.9)
-MacやLinuxでも動作させることは可能ですが、\
-アダプタのドライバ対応状況やアプリ実行にroot権限が必要なことから、\
-Windows版に比べて難易度は高いです。
+  MacやLinuxでも動作させることは可能ですが、\
+  アダプタのドライバ対応状況やアプリ実行にroot権限が必要なことから、\
+  Windows版に比べて難易度は高いです。
 
 ## アプリケーションのフォルダ構成
 ```
