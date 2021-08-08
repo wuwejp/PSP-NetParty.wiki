@@ -1,5 +1,3 @@
-# PSP NetPartyについて
-
 <!---
 /blue.png,,50%
 /green.png
