@@ -45,6 +45,11 @@ PSP NetParty (ネトパ・PNP) は、XLink KaiやMHP Tunnelのように<br/>
   アダプタのドライバ対応状況やアプリ実行にroot権限が必要なことから、\
   Windows版に比べて難易度は高いです。
 
+## クライアント・サーバーの使い方
+\[ [クライアント(PlayClient)](https://github.com/montehunter/PSP-NetParty/wiki/%E3%83%97%E3%83%AC%E3%82%A4%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%88(PlayClient)%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) \]
+
+\[ [各種サーバー](https://github.com/montehunter/PSP-NetParty/wiki/%E5%90%84%E7%A8%AE%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6) \]
+
 ## アプリケーションのファイル・フォルダ構成
 ```
  PSPNetParty
